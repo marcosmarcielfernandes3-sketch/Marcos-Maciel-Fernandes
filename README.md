@@ -37,7 +37,6 @@ Para começar a jogar, basta apenas fazer o download do arquivo principal do gam
 
 | Ação    | Controle |
 |---|---  |
-
 | Mover   | W, A, S, D ou setas |
 | Mirar   | Mouse |
 | Impulso | Espaço |
@@ -54,3 +53,6 @@ Modificações do jogo:
 
 Troquei o nome do jogo.
 Coloquei cores diferentes. 
+Mudei as cores dos elementos.
+Adicionei um fundo listrado de vermelho.
+Aumentei a velocidade dos tiros.
